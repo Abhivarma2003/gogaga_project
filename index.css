@@ -1,0 +1,314 @@
+
+body {
+    font-family: 'Poppins', sans-serif; /* Replace with actual font */
+    color: #333; /* Dark gray for general text */
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.05); /* Subtle shadow for the sticky nav */
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.navbar-brand img {
+    height: 35px; /* Adjust logo size */
+}
+
+.navbar-nav .nav-link {
+    color: #555;
+    font-weight: 500;
+    margin-left: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #007bff; /* Primary color for active/hover states */
+}
+
+/* Hero Section */
+.hero-section {
+    padding-top: 100px; /* Adjust based on navbar height */
+    padding-bottom: 60px;
+    background-color: #f8f9fa; /* Light background for this section */
+}
+
+.hero-section h1 {
+    font-size: 3.5rem; /* Adjust font size for heading */
+    line-height: 1.2;
+    color: #212529;
+}
+
+.hero-section .lead {
+    font-size: 1.25rem;
+    color: #555;
+}
+
+.hero-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+}
+
+.hero-section ul li {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section ul li i {
+    margin-left: 5px;
+}
+
+/* Training Section */
+.training-section {
+    background-color: #f4f7f6; /* Light gray background */
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.training-section h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 3rem;
+}
+
+.training-section .card {
+    border-radius: 1rem !important; /* Larger border-radius */
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.training-section .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.1);
+}
+
+.training-section .card-img-top {
+    height: 180px; /* Fixed height for consistent image size */
+    object-fit: cover;
+}
+
+.training-section .card-body {
+    padding: 1.5rem;
+}
+
+.training-section .card-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.training-section .card-footer {
+    border-top: none;
+    padding-top: 0.5rem;
+    padding-bottom: 1.5rem;
+    background-color: transparent;
+}
+
+.training-section .btn-primary {
+    background-color: #007bff; /* Primary button color */
+    border-color: #007bff;
+    font-weight: 500;
+}
+
+.training-section .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.training-section .card.bg-dark {
+    background-color: rgba(0,0,0,0.6) !important; /* Dark overlay for the last card if image is too bright */
+    background-blend-mode: multiply; /* Blend mode for better text readability on image */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    padding: 20px; /* Inner padding */
+}
+.training-section .card.bg-dark .card-body {
+    padding: 0; /* Adjust internal padding */
+}
+.training-section .card.bg-dark .btn-outline-light {
+    border-color: #fff;
+    color: #fff;
+}
+.training-section .card.bg-dark .btn-outline-light:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+
+/* Volatility Section */
+.volatility-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #fff;
+}
+
+.volatility-section h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #212529;
+}
+
+.volatility-section .lead {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.volatility-section .btn-dark {
+    background-color: #212529;
+    border-color: #212529;
+    font-weight: 500;
+    padding: 0.8rem 2.5rem;
+}
+
+.volatility-section .btn-dark:hover {
+    background-color: #000;
+    border-color: #000;
+}
+
+.volatility-section img {
+    max-width: 100%;
+    height: auto;
+    /* You might need to adjust margin-top for smaller screens */
+}
+
+
+/* Trading Music Section */
+.trading-music-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    color: white;
+    text-align: center;
+    background-color: #333; /* Fallback background color */
+    background-size: cover;
+    background-position: center;
+    position: relative; /* For overlay */
+}
+
+.trading-music-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Dark overlay for text readability */
+    z-index: 1;
+}
+
+.trading-music-section > .container {
+    position: relative;
+    z-index: 2; /* Ensure content is above overlay */
+}
+
+.trading-music-section h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 2rem;
+}
+
+.trading-music-section p {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+}
+
+.trading-music-section img {
+    filter: brightness(0) invert(1); /* Makes logos white */
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.trading-music-section img:hover {
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    font-size: 0.9rem;
+    padding: 1.5rem 0;
+}
+
+/* Responsive Adjustments (using Bootstrap's breakpoints but also custom for finer control) */
+@media (max-width: 991.98px) { /* Medium devices and smaller */
+    .hero-section .col-lg-6 {
+        order: 2;
+    }
+    .hero-section .col-lg-6:first-child {
+        order: 1;
+    }
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+    .volatility-section h2 {
+        font-size: 2.5rem;
+    }
+    .trading-music-section h2 {
+        font-size: 2.5rem;
+    }
+    .training-section .card-img-top {
+        height: 220px; /* Adjust height for tablet */
+    }
+}
+
+@media (max-width: 767.98px) { /* Small devices and smaller */
+    .navbar-nav {
+        text-align: center;
+        margin-top: 1rem;
+    }
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        margin-bottom: 0.5rem;
+    }
+    .hero-section {
+        padding-top: 80px;
+        text-align: center;
+    }
+    .hero-section .row {
+        flex-direction: column-reverse; /* Stack image below text on mobile */
+    }
+    .hero-section img {
+        margin-bottom: 2rem;
+    }
+    .training-section .card-img-top {
+        height: 180px; /* Back to slightly smaller for mobile */
+    }
+    .volatility-section {
+        text-align: center;
+    }
+    .trading-music-section h2 {
+        font-size: 2rem;
+    }
+    .trading-music-section img {
+        height: 25px; /* Adjust logo size for mobile */
+    }
+}
+
+/* Custom Utilities (if needed) */
+.text-uppercase {
+    text-transform: uppercase;
+}
+.fw-bold {
+    font-weight: 700;
+}
+.fw-medium {
+    font-weight: 500;
+}
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+.pb-3 {
+    padding-bottom: 1rem !important;
+}
